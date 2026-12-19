@@ -12,7 +12,7 @@ Sitio estático creado con **Jekyll** (basado en el tema [al-folio](https://gith
 - `_teachings/` — Cursos y materiales de la sección *Trabajo*.
 - `_recursos_tac/` — Fichas de la sección *Recursos EDU* (compiladas en `assets/json/recursos-tac.json`).
 - `_ple_ignacio/` — Secciones del *PLE* (compiladas en `assets/json/ple-ignacio.json`).
-- `_data/` — Redes sociales (`socials.yml`) y citas de Google Scholar (`citations.yml`).
+- `_data/socials.yml` — Redes sociales y enlace al CV.
 - `assets/` — Imágenes, CV en PDF, estilos y scripts.
 
 ## Uso diario (Windows)

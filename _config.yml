@@ -105,7 +105,6 @@ exclude:
   - Gemfile.lock
   - LICENSE
   - README.md
-  - requirements.txt
   - vendor/
 keep_files:
   - CNAME
@@ -186,9 +185,6 @@ scholar:
   query: "@*"
   group_by: year
   group_order: descending
-
-enable_publication_badges:
-  google_scholar: true
 
 filtered_bibtex_keywords:
   [
