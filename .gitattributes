@@ -1,2 +1,4 @@
 # Force LF line endings, needed for Docker to work on Windows
 *.sh text eol=lf
+# Force CRLF line endings for Windows batch scripts
+*.bat text eol=crlf

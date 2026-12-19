@@ -2,12 +2,9 @@
 layout: page
 permalink: /teaching/
 title: "Trabajo"
-description: Cursos, materiales, calendario, and recursos parar clases que hago.
+description: Cursos, materiales y recursos para las clases que imparto.
 nav: true
 nav_order: 6
-calendar: true
 ---
-
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
 
 {% include courses.liquid %}
