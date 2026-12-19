@@ -11,8 +11,17 @@ Sitio estático creado con **Jekyll** (basado en el tema [al-folio](https://gith
 El proceso habitual consta de 4 pasos:
 
 1. **Edita o crea el archivo** que corresponda en tu carpeta del proyecto (ver guía rápida abajo).
-2. **Previsualiza en local *(opcional)***: abre **Docker Desktop** y ejecuta `start_portfolio.bat`. En unos segundos se abrirá tu navegador en `http://localhost:8080/al-folio-main/` y podrás ver los cambios en tiempo real. Pulsa `Ctrl + C` en la consola para detener el servidor.
-3. **Sube los cambios**: ejecuta `subir_cambios.bat`, escribe un mensaje breve describiendo lo que has cambiado y pulsa `Enter`. El script guarda todo (`git add` + `git commit`) y lo sube a GitHub (`git push`).
+2. **Previsualiza en local *(opcional)***: con **Docker Desktop** abierto, arranca el servidor local desde una terminal en la raíz del proyecto:
+   ```bash
+   docker compose up
+   ```
+   Después abre `http://localhost:8080/al-folio-main/` en el navegador para ver los cambios en tiempo real. Pulsa `Ctrl + C` para detener el servidor.
+3. **Sube los cambios a GitHub**:
+   ```bash
+   git add -A
+   git commit -m "Descripción breve de los cambios"
+   git push origin main
+   ```
 4. **Espera ~1 minuto**: GitHub Actions (`.github/workflows/deploy.yml`) compilará y publicará automáticamente la nueva versión en `https://imonclus.github.io/al-folio-main/`.
 
 > **Edición rápida sin ordenador ni Docker:** para cambios pequeños de texto también puedes abrir el archivo directamente en GitHub, pulsar el icono de editar (lápiz) y guardar el *commit* en la rama `main`. La web se actualizará automáticamente en ~1 minuto.
