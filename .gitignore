@@ -13,3 +13,5 @@ assets/libs/
 Gemfile.lock
 node_modules/
 vendor
+start_portfolio.bat
+subir_cambios.bat
